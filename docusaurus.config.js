@@ -87,6 +87,11 @@ const config = {
         {property: 'og:type', content: 'website' },
         {property: 'og:image', content: 'https://patricioaraneda.cl/inteligencia-artificial/img/inteligencia-artificial.jpg' },
       ],
+      docs: {
+      sidebar: {
+        hideable: true,
+        },
+      },
       // Replace with your project's social card
       image: 'img/inteligencia-artificial.jpg',
       colorMode: {
